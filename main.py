@@ -2,6 +2,7 @@
 
 import os
 
+# Gate: 1-120 characters in /output/entry.txt; this line is 84, no trailing newline.
 LINE = "Pleeease, one more story but just the middle, so it's not a whole 'nother one, okay?"
 
 
